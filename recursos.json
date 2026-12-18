@@ -841,5 +841,13 @@
     "Etiquetas": ["aplicaciones-externas-plantillas", "Juegos"],
     "FechaPublicacion": "2026-09-04",
     "Seccion": "aplicaciones-externas"
+  },
+  {
+    "Título": "PracticaMatesPAU — Ejercicios de Matemáticas para Selectividad",
+    "URL": "https://sergarb1.github.io/PracticaMatesPAU/",
+    "Descripción": "Herramienta web gratuita e instalable (PWA) para practicar ejercicios de matemáticas de selectividad (PAU/EBAU) al ritmo de cada estudiante, sin registro.",
+    "Etiquetas": ["mates-herramienta", "PAU"],
+    "FechaPublicacion": "2026-12-18",
+    "Seccion": "mates"
   }
 ]

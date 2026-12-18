@@ -1,5 +1,13 @@
 [
   {
+    "Título": "PracticaMatesPAU",
+    "Descripción": "Practica ejercicios de Matemáticas de selectividad (PAU/EBAU) a tu ritmo. Web gratuita, sin registro e instalable como app en el móvil.",
+    "URL": "https://sergarb1.github.io/PracticaMatesPAU/",
+    "Icono": "calculator",
+    "Etiquetas": ["Matemáticas"],
+    "FechaPublicacion": "2026-12-18"
+  },
+  {
     "Título": "Sociograma de Aula",
     "Descripción": "Crea sociogramas de aula, analiza relaciones sociales y dinámicas de grupo. Datos locales, exportable a JSON.",
     "URL": "https://sergarb1.github.io/SociogramaAula/",

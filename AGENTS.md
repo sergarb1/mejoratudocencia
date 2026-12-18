@@ -10,7 +10,7 @@ Web estática con Vue 3 + Tailwind CSS + Lucide icons. Sin build step — CDN di
 - `js/tailwind-config.js` — Config de Tailwind (paleta primary, fuentes) compartida por todas las páginas
 - `js/app.css` — CSS común: gradient-bg, glass-effect, cards, article-content, transiciones Vue, list-enter/leave/move
 - `aplicaciones.json` — Datos de aplicaciones cargados por `aplicaciones.html` e `index.html`
-- `recursos.json` — Datos de recursos cargados dinámicamente por `recursos.html` e `index.html`. **87 recursos** en 9 secciones: tutorias (8), conflictos (8), diversidad (9), metodologias (8), evaluacion (7), ia-pedagogica (10), herramientas (6), aplicaciones-externas (23), mates (8)
+- `recursos.json` — Datos de recursos cargados dinámicamente por `recursos.html` e `index.html`. **88 recursos** en 9 secciones: tutorias (8), conflictos (8), diversidad (9), metodologias (8), evaluacion (7), ia-pedagogica (10), herramientas (6), aplicaciones-externas (23), mates (9)
 - `experiencias/` — Artículos de experiencias de aula, cada uno en su subcarpeta `experiencias/<slug>/`
 - `mates/` — Subweb de matemáticas con su propio index, libros, proyectos
 - `campana.md` — Plan de campaña para Telegram e Instagram (beta, estreno septiembre 2026)
@@ -110,7 +110,7 @@ Todo el CSS común está centralizado en `js/app.css`. La configuración de Tail
 
 ## Curación de recursos (`recursos.json`)
 
-El catálogo cuenta actualmente con **87 recursos** distribuidos en 9 secciones:
+El catálogo cuenta actualmente con **88 recursos** distribuidos en 9 secciones:
 
 | Sección | ID | Cant. | Tipos habituales | Categorías secundarias |
 |---------|----|-------|------------------|------------------------|
@@ -118,7 +118,7 @@ El catálogo cuenta actualmente con **87 recursos** distribuidos en 9 secciones:
 | IA Pedagógica | `ia-pedagogica` | 10 | web, guia, herramienta, lista | Docentes, Formación, IA, Planificación, Prompts, Visual Thinking, Ética |
 | Atención a la Diversidad | `diversidad` | 9 | guia, web, material, plantilla | Altas Capacidades, DUA, Dislexia, Inclusión, Orientación, SAAC, TDAH, TEA |
 | Tutoría y Emociones | `tutorias` | 8 | web, material, dinamica | Cohesión, Emociones, Prevención, Técnicas de estudio, Tutoría, Orientación |
-| Matemáticas | `mates` | 8 | libro, web, guia, problemas, herramienta | 1º ESO, ABR, ESO, Gráficas, Razonamiento |
+| Matemáticas | `mates` | 9 | libro, web, guia, problemas, herramienta | 1º ESO, ABR, ESO, Gráficas, PAU, Razonamiento |
 | Metodologías Activas | `metodologias` | 8 | guia, web, material | ABP, Cooperativo, Design Thinking, Flipped Classroom, Gamificación |
 | Gestión de Conflictos | `conflictos` | 8 | guia, app, web | Acoso escolar, Convivencia, Mediación, Sociometría |
 | Evaluación Formativa | `evaluacion` | 7 | herramienta | Cuaderno del profesor, Evaluación online, Rúbricas, Tests |

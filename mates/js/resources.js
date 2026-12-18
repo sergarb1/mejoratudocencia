@@ -39,7 +39,8 @@ const APP_DATA = {
     { title: "Retomates", description: "Juegos y retos matemáticos para divertirse aprendiendo.", url: "http://www.retomates.es", tag: "Lógica" },
     { title: "Las Mates de Mates", description: "Recursos didácticos para secundaria y bachillerato.", url: "https://lasmatematicas.eu", tag: "Educativa" },
     { title: "Sangakoo", description: "Red social para aprender matemáticas colaborando.", url: "https://www.sangakoo.com", tag: "Comunidad" },
-    { title: "Mathigon", description: "El 'libro de texto del futuro' interactivo.", url: "https://mathigon.org", tag: "Visualización" }
+    { title: "Mathigon", description: "El 'libro de texto del futuro' interactivo.", url: "https://mathigon.org", tag: "Visualización" },
+    { title: "PracticaMatesPAU", description: "Ejercicios de matemáticas de selectividad (PAU/EBAU) para practicar online, sin registro y con app instalable.", url: "https://sergarb1.github.io/PracticaMatesPAU/", tag: "Herramienta" }
   ],
   quotes: [
     "Un proyecto nacido en el aula para llevar las matemáticas más allá del papel. Creado con pasión por la enseñanza y el diseño libre.",
